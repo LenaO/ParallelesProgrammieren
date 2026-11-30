@@ -1,0 +1,5 @@
+/* Hohe Abbildungen nicht größer als der Bildschirm darstellen */
+figure img {
+  max-height: 75vh;
+  object-fit: contain;
+}

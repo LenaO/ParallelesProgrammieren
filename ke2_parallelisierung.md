@@ -18,7 +18,7 @@ An der Prüfung nehmen 1000 Studierende teil.
 Im Anschluss muss die Prüfung korrigiert werden.
 
 :::{figure} Bilder/single_teacher.png
-:figclass: margin
+:width: 50%
 :label: fig:singleTeacher
 
 Bearbeitung der Aufgabe durch eine Lehrkraft
@@ -36,7 +36,7 @@ Wenn sie für die Korrektur einer Klausur $p$ Minuten braucht, braucht sie bei $
 Es gibt nun verschiedene Methoden, dies zu parallelisieren, was in diesem Fall heißt die Korrektur auf mehrere Lehrkräfte aufzuteilen.
 
 :::{figure} Bilder/temporal_teacher.png
-:figclass: margin
+:width: 50%
 :label: fig:tempTeacher
 
 Temporäre Parallelität bei der Klausurkorrektur
@@ -133,7 +133,7 @@ Auch hier können wir wieder eine Betrachtung des Speedups machen:
 - Die Zeit für die Erledigung von n Aufträgen durch eine einzige Lehrkraft sei wieder $np$
 
 :::{figure} Bilder/datap_teacher.png
-:figclass: margin
+:width: 50%
 :label: fig:DataTeacher
 
 Bearbeitung der Aufgabe mit Datenparallelität
@@ -190,7 +190,7 @@ Ein Nachteil, der im vorherigen Abschnitt beschriebenen Methode ist, dass die Au
 Eine Methode dies zu verbessern ist eine *dynamische Verteilung* der Last.
 
 :::{figure} Bilder/dynamic_teacher.png
-:figclass: margin
+:width: 50%
 :label: fig:dynamicTeacher
 
 Bearbeitung der Aufgabe mit dynamischer Lastverteilung
@@ -267,7 +267,7 @@ Noch eine Anmerkung zum Schluss: Auch wenn die einzelnen Aufgaben, die Verteilt 
 ### Parallelität mit Task-Graphen
 
 :::{figure} Bilder/Task2.png
-:figclass: margin
+:width: 50%
 :label: fig:task1
 
 Task-Graph, wenn keine Abhängigkeiten zwischen den Aufgaben bestehen
@@ -291,7 +291,7 @@ Die Richtung des Pfeils zeigt den Vorrang an.
 Eine Aufgabe an der Spitze eines Pfeils kann erst dann bearbeitet werden, wenn alle Aufgaben, von denen Pfeile auf die Aufgabe verweisen, erledigt sind.
 
 :::{figure} Bilder/Task1.png
-:figclass: margin
+:width: 50%
 :label: fig:task2
 
 Task-Graph, wenn die linear voneinander abhängig sind
@@ -308,7 +308,7 @@ Wenn der Task-Graph wie in Abbildung {ref}`fig:task2` oder {ref}`fig:task3` ist,
 4 zugeordnet werden, die in der Montagelinie (oder Pipeline) neben der Lehrkraft 2 sitzen.
 
 :::{figure} Bilder/Task3.png
-:figclass: margin
+:width: 50%
 :label: fig:task3
 
 Task-Graph mit Abhängigkeiten
@@ -349,6 +349,7 @@ Zum Beispiel die Aufgaben $T_1$, $T_2$, $T_5$, $T_6$, $T_7$, $T_{12}$ und $T_{13
 Ein Diagramm, das die Beziehung zwischen den Aufgaben zeigt, ist in Abbildung {ref}`fig:cooktask` dargestellt.
 
 :::{figure} Bilder/Cook_Task.png
+:width: 80%
 :label: fig:cooktask
 
 Task Graph für das Rezept *Chinesischer Gemüsereis*
@@ -467,7 +468,7 @@ Bevor wir mit dem *praktischen* parallelen Programmieren beginnen, wollen wir un
 Um nützlich zu sein, muss ein solches Modell von vielen Details eines bestimmten Computersystems abstrahieren und gleichzeitig die Eigenschaften, die einen größeren Einfluss auf die Ausführungszeit haben, berücksichtigen.
 
 :::{figure} Bilder/pram1.png
-:figclass: margin
+:width: 50%
 :label: fig:pram1
 
 Das PRAM-Modell
@@ -507,7 +508,7 @@ Je nachdem, wie diese Lese- und Schreibkonflikte behandelt werden, sind verschie
 Schematisch ist die Aufteilung in Abbildung {ref}`fig:pram2` dargestellt.
 
 :::{figure} Bilder/pram2.png
-:figclass: margin
+:width: 50%
 :label: fig:pram2
 
 Die Unterteilung des PRAM-Modells
@@ -656,7 +657,7 @@ Warum ist dieser Algorithmus nicht für eine EREW-Architektur geeignet?
 :::
 
 :::{figure} Bilder/ring.png
-:figclass: margin
+:width: 50%
 :label: fig:ring
 
 Ring-Topologie
@@ -668,7 +669,7 @@ Wenn wir jedoch Cluster betrachten, haben wir keinen gemeinsamen Speicher mehr.
 Hier müssen wir das Verbindungsnetzwerk betrachten.
 
 :::{figure} Bilder/ring_with_nic.png
-:figclass: margin
+:width: 50%
 :label: fig:ring2
 
 Ring-Topologie mit NIC
@@ -697,7 +698,7 @@ Netzwerke sind durch vier Parameter gekennzeichnet:
    Im Falle eines Rings ist sie 2, wenn man die Verbindung zwischen dem NIC und der Rechnereinheit nicht mit zählt.
 
 :::{figure} Bilder/mesh.png
-:figclass: margin
+:width: 50%
 :label: fig:2dgitter
 
 2D-Gitter
@@ -707,7 +708,7 @@ Die ersten drei Parameter geben einen Hinweis auf die Leistung des Verbindungsne
 Der letzte Parameter ist proportional zu den Kosten der Switches und Verbindungen, aus denen das Netzwerk besteht.
 
 :::{figure} Bilder/Torus_1.png
-:figclass: margin
+:width: 50%
 :label: fig:2dtorus
 
 2D-Torus
@@ -735,7 +736,7 @@ Die Anzahl der Ports pro Switch ist einheitlich 4 für alle Switches im Torus.
 Der längste Abstand zwischen zwei Knoten ist $\sqrt{n}-1$, wenn $\sqrt{n}$ ungerade ist, sonst $\sqrt{n}$
 
 :::{figure} Bilder/8cube.png
-:figclass: margin
+:width: 50%
 :label: fig:8cube
 
 3-D Hyperwürfel
@@ -755,7 +756,7 @@ In einem 4er-Würfel beträgt die maximale Anzahl von Hops (d.h. die Anzahl der 
 Ein Hyperwürfel ist eine reichhaltige Verbindungsstruktur mit vielen guten theoretischen Eigenschaften und ermöglicht daher die Abbildung vieler anderer Verbindungsstrukturen.
 
 :::{figure} Bilder/16cube.png
-:figclass: margin
+:width: 50%
 :label: fig:16cube
 
 4-D Hyperwürfel
@@ -796,6 +797,7 @@ Dieses Kapitel hat die wichtigsten Konzepte zur Parallelisierung und zur modellb
 ## Lösungen der Selbsttestaufgaben
 
 :::{figure} Bilder/a1.png
+:width: 90%
 :label: fig:a2
 
 Zeitlicher Verlauf der Korrektur
@@ -836,6 +838,7 @@ Eine mögliche Lösung ist in Abbildung {ref}`fig:a3` dargestellt.
 
 
 :::{figure} Bilder/A3.png
+:width: 40%
 :label: fig:a3
 
 Möglicher Task-Graph

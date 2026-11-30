@@ -21,7 +21,7 @@ Im Anschluss daran werden wir die Grundlagen von MPI diskutieren und die wichtig
 ## Programmieren mit verteilten Speichern
 
 :::{figure} Bilder/parallel_Procs.png
-:figclass: margin
+:width: 50%
 :label: fig:MPI:Procs
 
 Prozess-Parallele Kommunikation
@@ -29,7 +29,7 @@ Prozess-Parallele Kommunikation
 
 
 :::{figure} Bilder/parallel_threads.png
-:figclass: margin
+:width: 50%
 :label: fig:MPI:thread
 
 Thread-Parallele Kommunikation
@@ -781,7 +781,7 @@ Dies bedeutet, dass wir 0.625-mal so viel Speicher benötigen würden wie zuvor 
 
 
 :::{figure} Bilder/matrix1.png
-:figclass: margin
+:width: 50%
 :label: fig:step1
 
 Matrix-Vektor-Multiplikation 1. Runde
@@ -789,7 +789,7 @@ Matrix-Vektor-Multiplikation 1. Runde
 
 
 :::{figure} Bilder/matrix2.png
-:figclass: margin
+:width: 50%
 :label: fig:step2
 
 Matrix-Vektor-Multiplikation 2. Runde
@@ -797,7 +797,7 @@ Matrix-Vektor-Multiplikation 2. Runde
 
 
 :::{figure} Bilder/matrix3.png
-:figclass: margin
+:width: 50%
 :label: fig:step3
 
 Matrix-Vektor-Multiplikation 3. Runde
@@ -805,7 +805,7 @@ Matrix-Vektor-Multiplikation 3. Runde
 
 
 :::{figure} Bilder/matrix4.png
-:figclass: margin
+:width: 50%
 :label: fig:step4
 
 Matrix-Vektor-Multiplikation 4. Runde
@@ -1232,7 +1232,7 @@ Bei T4 hat jedoch nur Prozess $0$ die Barriere verlassen.
 Erst bei T6 haben alle drei Prozesse die Barriere verlassen.
 
 :::{figure} Bilder/Barrier.png
-:figclass: margin
+:width: 50%
 :label: fig:MPI:Barrier
 
 Die Barriere
@@ -1277,7 +1277,7 @@ int MPI_Bcast(
 
 
 :::{figure} Bilder/MPI_Bcast.png
-:figclass: margin
+:width: 50%
 :label: fig:bcast
 
 MPI_Bcast
@@ -1317,7 +1317,7 @@ Der Sende-Puffer sollte daher $n_{procs} \cdot `send_count` \cdot `sizeof(dataTy
 
 
 :::{figure} Bilder/MPI_Scatter.png
-:figclass: margin
+:width: 50%
 :label: fig:MPI:Scatter
 
 MPI_Scatter
@@ -1351,7 +1351,7 @@ Diese Routine ist sehr nützlich für viele parallele Algorithmen, wie z.B. para
 
 
 :::{figure} Bilder/MPI_Gather.png
-:figclass: margin
+:width: 50%
 :label: fig:MPI:Gather
 
 MPI_Gather
@@ -1380,7 +1380,7 @@ int MPI_Allgather(
 
 
 :::{figure} Bilder/MPI_Allgather.png
-:figclass: margin
+:width: 50%
 :label: fig:MPI:Allgather
 
 MPI_Allgather
@@ -1472,7 +1472,7 @@ int MPI_Alltoall(
 
 
 :::{figure} Bilder/MPI_Alltoall.png
-:figclass: margin
+:width: 50%
 :label: fig:MPI:Alltoall
 
 MPI_Alltoall
@@ -1521,7 +1521,7 @@ Daneben gibt es auch die Möglichkeit, eigene Operationen selbst zu definieren, 
 
 
 :::{figure} Bilder/MPI_Reduce.png
-:figclass: margin
+:width: 50%
 :label: fig:MPI:Reduce
 
 MPI_Reduce
@@ -1544,7 +1544,7 @@ int MPI_Reduce(
 
 
 :::{figure} Bilder/MPI_Allreduce.png
-:figclass: margin
+:width: 50%
 :label: fig:MPI:AllReduce
 
 MPI_Allreduce

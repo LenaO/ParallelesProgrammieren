@@ -92,7 +92,7 @@ Sie legen lediglich High-Level-Transformationen von Daten in den physischen Part
 ### Transformationen
 
 :::{figure} Bilder/narrowTrans.png
-:figclass: margin
+:width: 50%
 :label: Fig:NarrowTrans
 
 Enge Transformation
@@ -100,7 +100,7 @@ Enge Transformation
 
 
 :::{figure} Bilder/wideTrans.png
-:figclass: margin
+:width: 50%
 :label: Fig:wideTrans
 
 Breite Transformation
@@ -390,7 +390,7 @@ b = ByteType
 ```
 
 :::{figure} Bilder/Catalyst1.png
-:figclass: margin
+:width: 50%
 :label: fig:cataLyst
 
 Rolle von Catalyst
@@ -406,7 +406,7 @@ Gehen wir also die Ausführung einer einzelnen strukturierten API-Abfrage vom Be
 Hier ist ein Überblick über die Schritte:
 
 :::{figure} Bilder/spark_planing.png
-:figclass: margin
+:width: 50%
 :label: fig:planLogik
 
 Ablauf der Erstellung eines logischen Plans in Spark
@@ -442,7 +442,7 @@ Die physische Planung führt zu einer Reihe von RDDs und Transformationen.
 Dieses Ergebnis ist der Grund, warum Spark als Compiler bezeichnet wird - es nimmt Abfragen in DataFrames, DataSets und SQL und kompiliert sie in RDD-Transformationen.
 
 :::{figure} Bilder/SparkPhyPlaning.png
-:figclass: margin
+:width: 50%
 :label: fig:sparkPhysik
 
 Planung des physischen Ausführungsplans in Spark

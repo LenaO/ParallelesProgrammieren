@@ -90,7 +90,7 @@ Sogenannte Multithreading-Programme können auf verschiedene Arten geschrieben w
 OpenMP versucht, die Programmierung zu vereinfachen und den Benutzerinnen und Benutzern zu helfen, eine Reihe von möglichen Programmierfehlern zu vermeiden, indem es einen strukturierten Ansatz bietet.
 
 :::{figure} Bilder/forkjoin.png
-:figclass: margin
+:width: 50%
 :label: fig:openmp:fork
 
 Fork-Join-Modell von OpenMP
@@ -303,14 +303,14 @@ Mit diesen beiden Funktionen können wir nun die Arbeit zwischen den Threads auf
 Dabei bekommt der erste Thread die ersten $n$ Elemente, der zweite Thread den zweiten Teil und so weiter.
 
 :::{figure} Bilder/blockwise.png
-:figclass: margin
+:width: 50%
 :label: omp:fig:block
 
 Verteilung blockweise
 :::
 
 :::{figure} Bilder/clockwise.png
-:figclass: margin
+:width: 50%
 :label: omp:fig:clock
 
 Verteilung nacheinander
@@ -554,14 +554,14 @@ Interrupts, die auftreten können).
 Sie wird zu einem Fehler, wenn eine oder mehrere der möglichen Verhaltensweisen unerwünscht sind.
 
 :::{figure} Bilder/race1.png
-:figclass: margin
+:width: 50%
 :label: fig:omp:race1
 
 Idealer Ablauf bei dem Zugriff auf eine gemeinsame Variable
 :::
 
 :::{figure} Bilder/race2.png
-:figclass: margin
+:width: 50%
 :label: fig:omp:race2
 
 Falscher, aber möglicher Ablauf beim Zugriff auf eine gemeinsame Variable
@@ -1214,6 +1214,7 @@ In der nächsten parallelen Region gilt dann jedoch wieder der vorherige Wert.
 Der Ablauf der Entscheidung, wie viele Threads verwendet werden, ist in Abbildung {ref}`fig:numfig` zu sehen.
 
 :::{figure} Bilder/numthread.png
+:width: 90%
 :label: fig:numfig
 
 Wie wird die Anzahl der Threads festgelegt?

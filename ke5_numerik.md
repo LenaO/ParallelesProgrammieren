@@ -321,7 +321,7 @@ Die Eigenschaften der neuen Topologie sind in den Argumenten `ndims`, `dims` und
 Das Array `dims` bestimmt die Größe entlang jeder Dimension.
 
 :::{figure} Bilder/9Procs.png
-:figclass: margin
+:width: 50%
 :label: fig:9procs
 
 Kartesische Topologie mit 9 Prozessen und Umschlag: Jeder Prozess hat vier Nachbarn
@@ -351,7 +351,7 @@ MPI_Cart_coords(comm_2d, my2drank, 2, mycoords);
 
 
 :::{figure} Bilder/canon_init.png
-:figclass: margin
+:width: 50%
 :label: fig:cannonstart
 
 Initiale Verteilung der Matrizen, mit Pfeilen für die initiale Verschiebung
@@ -935,7 +935,7 @@ Die Temperatur wird im Stab eine lineare Verteilung zwischen den beiden festen T
 In Abbildung {ref}`fig:stencilSol` ist dargestellt, wie sich die Lösung für einen Stab der Länge eins für $1000$ Punkte (also $\Delta x=0.001$) für $T_l=24$, $T_r=18$ und $T_0=20$ dieser linearen Verteilung annähert.
 
 :::{figure} Bilder/1d_verteilung.png
-:figclass: margin
+:width: 50%
 :label: fig:stencilSol
 
 Lösung nach unterschiedlichen Iterationen für die 1-D Wärme-Gleichung
@@ -978,7 +978,7 @@ Damit nun aber jeder Prozess auch die Randpunkte seines Bereiches berechnen kann
 Das bedeutet, dass in jeder Iteration diese Randpunkte zwischen den Prozessen, mit der Hilfe von MPI, ausgetauscht werden müssen.
 
 :::{figure} Bilder/stencilMPI.png
-:figclass: margin
+:width: 50%
 :label: fig:stencilMPI
 
 Randaustausch in MPI für die 1-D Wärme Gleichung

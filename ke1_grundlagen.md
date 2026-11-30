@@ -398,7 +398,7 @@ sie ist begrenzt durch die Kommunikationen.
 ## Parallele Computerarchitekturen
 
 :::{figure} Bilder/SIMD.png
-:figclass: margin
+:width: 50%
 :label: fig:Flynn
 
 Einteilung paralleler Rechner nach Flynn
@@ -426,7 +426,7 @@ Die Unterteilung nach Flynn, mit der Ausnahme von SIMD, hat heute in der Praxis 
 ### Gemeinsamer und getrennter Speicher
 
 :::{figure} Bilder/sharedvsdist.png
-:figclass: margin
+:width: 50%
 :label: fig:sharedvsdistr
 
 Struktur von Shared-Memory- und Message-Passing-Systemen
@@ -465,7 +465,7 @@ Man spricht dann vom High-Throughput-Computing (kurz HTC), weil hier der Durchsa
 Im dritten Fall eines High-Availability-Clusters (kurz HA) erhöht man die Verfügbarkeit von Rechenleistung, indem man beim Ausfall von Computern schnell auf ein Ersatzsystem umschaltet.
 
 :::{figure} Bilder/beowolf.png
-:figclass: margin
+:width: 50%
 :label: fig:beowulf
 
 Aufbau eines einfachen Beowulf Clusters
@@ -518,6 +518,7 @@ Im Juni 2022 wurde das weltweit erste Exascale-System, *Frontier*, dort zum schn
 Allerdings meldet China seit 2022 wegen der amerikanischen Technologiesanktionen keine Systeme mehr an die TOP500 und es gibt Hinweise darauf, dass China bereits vorher ein Exascale-System hatte. Auch viele Hyperscaler wie Amazon, Google, Microsoft und Meta  lassen ihre Supercomputer nicht mehr aufnehmen.
 
 :::{figure} Bilder/Performance_croped.png
+:width: 80%
 :label: fig:performance
 
 Entwicklung der Performance der Top500 Systeme, Quelle: www.top500.org
@@ -565,7 +566,7 @@ Der Grund dafür ist, dass die verwendeten Netzwerktechnologien oft um ein Vielf
 Die vergleichsweise hohe Latenz und geringe Bandbreite der Verbindung zwischen den Knoten sorgt dafür, dass solche Systeme für die in den Top500 betrachteten Aufgaben nicht geeignet sind.
 
 :::{figure} Bilder/interconnects.pdf
-:figclass: margin
+:width: 50%
 :label: fig:Network
 
 Anteil der Netzwerk-Technologien in der Top500 Liste Quelle: www.top500.org

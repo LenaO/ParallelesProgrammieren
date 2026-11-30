@@ -77,7 +77,7 @@ In der Literatur werden zwei Arten von Systemen genannt:
 
 
 :::{figure} Bilder/cap.png
-:figclass: margin
+:width: 50%
 :label: fig:cap
 
 Beispiel für das CAP-Theorem
@@ -138,14 +138,14 @@ Dafür sind alle Daten in der Regel auf allen Knoten gleich gut (also schnell) v
 Bei Big-Data-Anwendungen überwiegt dafür oft die bessere Datenlokalisierung und die Vermeidung von Konflikten mit dem globalen gemeinsamen Speichersubsystem, da versucht wird, die Daten dort zu verarbeiten, wo sie auch gespeichert sind.
 
 :::{figure} Bilder/HPC_CLUSTER.png
-:figclass: margin
+:width: 50%
 
 Ein klassischer HPC Cluster mit einem parallelen Dateisystem
 :::
 
 
 :::{figure} Bilder/HDF_CLUSTER.png
-:figclass: margin
+:width: 50%
 
 Ein klassischer Big Data Cluster mit einem verteilten Dateisystem
 :::
@@ -303,7 +303,7 @@ Im Folgenden werden wir uns etwas genauer mit einer der ersten offenen Implement
 
 
 :::{figure} Bilder/Hadoop1Stack.png
-:figclass: margin
+:width: 50%
 :label: fig:HadoopStack
 
 Der Hadoop Stack V.1
@@ -411,6 +411,7 @@ Aus der Abbildung ist ersichtlich, dass die Eingabe, also die Daten, für ein Ma
 Die Daten müssen also dort gespeichert sein.
 
 :::{figure} Bilder/mapreduce_hadoop.png
+:width: 80%
 :label: fig:map_hadoop
 
 MapReduce auf Hadoop
@@ -503,7 +504,7 @@ Insgesamt gab es für Hadoop v1 einige Einschränkungen:
 
 
 :::{figure} Bilder/Hadoop2.png
-:figclass: margin
+:width: 50%
 :label: fig:hadoop2
 
 Aufbau von Hadoop v2
@@ -622,7 +623,7 @@ Der Treiberprozess führt eine vorher definierte `main()`-Funktion aus, befindet
 
 
 :::{figure} Bilder/SparkArk.png
-:figclass: margin
+:width: 50%
 :label: fig:sparkarch
 
 Architektur einer Spark-Anwendung
@@ -651,7 +652,7 @@ Spark unterstützt derzeit drei Clustermanager: einen einfachen integrierten eig
 ### Ausführungsmodi
 
 :::{figure} Bilder/SparkModi.png
-:figclass: margin
+:width: 50%
 :label: fig:sparkmodi
 
 Spark Ausführungsmodi

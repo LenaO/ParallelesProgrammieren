@@ -42,3 +42,5 @@ project:
 site:
   template: book-theme
   title: Parallele Programmierung und Grid Computing
+  options:
+    style: style.css
