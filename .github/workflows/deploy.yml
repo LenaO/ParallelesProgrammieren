@@ -43,7 +43,7 @@ jobs:
       - name: HTML bauen
         timeout-minutes: 10
         run: jupyter-book build --html
-      - uses: actions/upload-pages-artifact@v3
+      - uses: actions/upload-pages-artifact@v4
         with:
           path: ./_build/html
       - name: Auf GitHub Pages veröffentlichen
