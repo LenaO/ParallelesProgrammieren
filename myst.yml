@@ -1,0 +1,44 @@
+version: 1
+project:
+  title: Parallele Programmierung und Grid Computing
+  authors:
+    - name: Lena Oden
+    - name: Jörg Keller
+    - name: Klaus Nölp
+    - name: Elena Tikhonova
+  lang: de
+  abbreviations:
+    MPI: Message Passing Interface
+    OpenMP: Open Multi-Processing
+    HPC: High-Performance Computing
+    GPU: Graphics Processing Unit
+    FLOP: Floating Point Operation
+  math:
+    # Keep LaTeX math as-is (rendered by MathJax/KaTeX)
+  numbering:
+    heading_1: true
+    heading_2: true
+    figure: true
+    equation: true
+  toc:
+    - file: index.md
+    - file: ke1_grundlagen.md
+      title: "Kapitel 1: Grundlagen"
+    - file: ke2_parallelisierung.md
+      title: "Kapitel 2: Ansätze zur Parallelisierung"
+    - file: ke3_openmp.md
+      title: "Kapitel 3: OpenMP"
+    - file: ke4_mpi.md
+      title: "Kapitel 4: Message Passing"
+    - file: ke5_numerik.md
+      title: "Kapitel 5: Parallele Numerische Programmierung"
+    - file: ke6_bigdata.md
+      title: "Kapitel 6: Big Data: Map Reduce, Hadoop und Spark"
+    - file: ke7_spark.md
+      title: "Kapitel 7: Datenverarbeitung mit Spark"
+    - file: anhang.md
+      title: "Anhang: Eine kleine Einführung in C"
+
+site:
+  template: book-theme
+  title: Parallele Programmierung und Grid Computing
