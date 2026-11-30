@@ -32,9 +32,16 @@ jobs:
       - uses: actions/setup-python@v5
         with:
           python-version: "3.12"
+      - name: Bildwerkzeuge installieren (für PDF-Abbildungen)
+        run: |
+          sudo apt-get update
+          sudo apt-get install -y imagemagick ghostscript webp
+          # Ubuntu sperrt PDF in ImageMagick standardmäßig
+          sudo sed -i 's/rights="none" pattern="PDF"/rights="read|write" pattern="PDF"/' /etc/ImageMagick-6/policy.xml || true
       - name: Jupyter Book installieren
-        run: pip install "jupyter-book==2.1.2"
+        run: pip install --upgrade "jupyter-book>=2"
       - name: HTML bauen
+        timeout-minutes: 10
         run: jupyter-book build --html
       - uses: actions/upload-pages-artifact@v3
         with:
